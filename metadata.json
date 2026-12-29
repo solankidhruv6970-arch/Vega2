@@ -1,0 +1,6 @@
+{
+  "name": "Vega",
+  "description": "Personal media viewer for photos, videos, and titles from websites you add, kept locally on your device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
